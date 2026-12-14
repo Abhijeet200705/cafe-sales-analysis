@@ -267,13 +267,13 @@ Follow these steps to run the notebook locally.
 ### 1. Clone the Repository
 
 ```bash
-git clone <your-repository-url>
+git clone https://github.com/Abhijeet200705/cafe-sales-analysis
 ```
 
 ### 2. Navigate to the Project Directory
 
 ```bash
-cd <your-project-folder>
+cd C:\Users\KIIT\Desktop\eLabs\Cafe-Sales Analysis
 ```
 
 ### 3. Install the Required Libraries
